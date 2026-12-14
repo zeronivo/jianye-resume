@@ -1,0 +1,66 @@
+.paper {
+  color: #111;
+  font: var(--size)/var(--line) var(--font);
+  overflow-wrap: anywhere;
+  text-align: left;
+  background: white;
+}
+.paper .row {
+  white-space: pre-wrap;
+  position: relative;
+  orphans: 2;
+  widows: 2;
+}
+.paper .name {
+  font-weight: 750;
+  font-size: 22pt;
+  line-height: 1.25;
+  margin-bottom: 3pt;
+}
+.paper .contact {
+  font-size: 1.06em;
+}
+.paper .section {
+  font-weight: 700;
+  font-size: var(--heading);
+  margin: var(--gap) 0 4pt;
+  padding-bottom: 2pt;
+  border-bottom: 1.5px solid var(--accent);
+}
+.paper .title {
+  font-weight: bold;
+  font-size: 1.05em;
+  margin: 4pt 0 2pt;
+}
+.paper .name,
+.paper .section,
+.paper .title {
+  break-after: avoid;
+}
+.paper .date {
+  float: right;
+  font-size: 0.94em;
+  font-weight: 400;
+  margin-left: 8pt;
+}
+.paper .indent {
+  padding-left: 1.6em;
+}
+.paper .bullet {
+  position: absolute;
+  left: 0;
+  width: 1.25em;
+  text-align: center;
+  font-family: Arial;
+}
+.paper a {
+  color: var(--accent);
+}
+@media print {
+  body {
+    margin: 0;
+  }
+  .paper {
+    -webkit-print-color-adjust: exact;
+  }
+}

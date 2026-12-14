@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.tools/
+npm.tgz
+.env*
+*.log
+*.local
+.idea/
+.vscode/
+.DS_Store
+*.pdf
+*.docx
+*.pem
+*.key
+*.zip
+coverage/

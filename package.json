@@ -1,0 +1,41 @@
+{
+  "name": "jianye-resume",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "build": "vite build",
+    "start": "npm run build && node launch.mjs",
+    "test": "node --test tests/resume.mjs",
+    "check": "vue-tsc --noEmit",
+    "test:ui": "node tests/browser.js"
+  },
+  "dependencies": {
+    "@fastify/static": "^11.0.0",
+    "@tiptap/starter-kit": "^3",
+    "@tiptap/vue-3": "^3",
+    "@vitejs/plugin-vue": "^6",
+    "dexie": "^4",
+    "docx": "^9",
+    "fastify": "^5",
+    "lucide-vue-next": "^0.562",
+    "mammoth": "^1",
+    "pdfjs-dist": "^6.5.438",
+    "pinia": "^3",
+    "playwright": "^1.56",
+    "vite": "^7",
+    "vue": "^3.5",
+    "vuedraggable": "^4",
+    "zod": "^4"
+  },
+  "devDependencies": {
+    "@types/node": "^24",
+    "prettier": "^3.10.2",
+    "typescript": "^5",
+    "vue-tsc": "^3"
+  },
+  "version": "0.1.0",
+  "license": "MIT"
+}
