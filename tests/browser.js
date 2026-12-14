@@ -40,7 +40,8 @@ try {
   await p.reload();
   await p.waitForSelector('.name:text("用户甲")');
   await click("AI 导入");
-  await p.locator("input[type=file]").setInputFiles({
+  // setInputFiles can fire before the settings request unlocks the fieldset.
+  await p.locator("input[type=file]:enabled").setInputFiles({
     name: "test.txt",
     mimeType: "text/plain",
     buffer: Buffer.from("测试简历"),
